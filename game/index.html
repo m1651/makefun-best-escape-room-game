@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lantern Keeper's Room — an escape room</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #0a0e18;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #stage {
+    position: relative;
+    width: min(100vw, 160vh);
+    aspect-ratio: 8 / 5;
+    box-shadow: 0 0 90px rgba(0, 0, 0, 0.85);
+    background: #10182b;
+  }
+  #game {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: default;
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+</style>
+</head>
+<body>
+  <main id="stage">
+    <canvas id="game" width="1280" height="800"
+      aria-label="The Lantern Keeper's Room, a point and click escape room game"></canvas>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
